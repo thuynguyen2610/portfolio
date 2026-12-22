@@ -1,0 +1,93 @@
+﻿OMS Digital Formulator
+Easier access to regulatory documentation and starting point for formulator generation
+  
+
+OVERVIEW
+OMS Digital Formulator is the digital platform that saves time in the requirement gathering process and enhances the result of formulators generation for laboratories .
+On the one hand, It saves the sale representatives from collecting all the information from the customers via multiple excel questionnaires, analyze and upload them manually to the database. On the other hand, it removes the pain of scrolling through hundreds of notes and datasheets and help to adjust ingredients directly in the laboratory with an innovative, seamless user interface. 
+MY ROLE 
+User Research
+Information Architecture
+Prototyping
+Location
+Texas - USA
+
+
+
+
+The Challenge 
+For decades, the Business Unit Oil Mining Service (BU OMS) have relied on excel questionnaire forms to keep track of customers information, requirements and necessary product information. Then transfer it down to the laboratory, in which the process mainly rely on traditional hand-written formula, guideline handbooks and piles of paper documents to assist with formulation. 
+But with digital technology at our disposal, we can do better. 
+ Example of Customer Questionnaire 
+
+Example of Customer Questionnaire
+The Background 
+Following the success of InstaColr that setting the stone for digitalization in information collection in Clariant BU Masterbatches, the BU OMS (Oil Mining Service) has requested me to support them to enhance their current requirement collection process. Their Sale Representative Team faced the same difficulties and frustrations as the Sale Team in BU Masterbatches and they want to have a solution to improve the current exhausting and time-consuming requirement collection process. 
+After the first introduction call with key stakeholders : BU Global Head, Sale Managers, Lab Managers to gather input and understanding about their background and current problems, it became clear that the issues are carried not only within the Sale Team but also with the Lab Technicians. We agreed on the need for a more comprehensive research in order to create the product that could bring value to their obstacles.
+The goal was to provide Minimal Viable Product (MVP) for the Sale Representative to collect information effectively and provides a strong starting point for a formulation to the Lab Technicians.
+
+
+The Research
+ Understanding Current Process
+I illustrated the Process & Stakeholders Map based on the information collected from BU Global Head and Regional Heads. The aim was to understand wide spectrum of collaboration between different stakeholders and the dynamic step of the process from the beginning to the end.
+  
+
+Current OMS End-to-end process
+Qualitative Interview
+During the initial discovery phase, we set up 1-1 interview sessions with Field Sale Representatives and Lab Technicians in different locations around Texas. The goal was to understand their current approach and their underlying needs and frustrations with requirement gathering and data analyzing process to come up with potential formulation. 
+I categorized the insights based on the role of the participants. 
+1. Sale Representatives
+Main Frustrations
+•  Many e-mails, telephone calls and visits needed to get all the necessary product information
+•  Data on PDF docs and excels make it impossible to track changes and manage who has the most recent valid document
+•  Questionnaires are being complained by customers as they are too long and complicated 
+•  No internet connection at the field makes it difficult to track and to upload information
+Main Goals
+•  Shorten the sales cycles 
+•  Ability to search and record data offline
+•  Generate high-quality leads.
+2. Lab Technicians
+Main Frustrations
+•  A lot of time and effort go into transcribing and processing data from PDF and excel documents
+•  The formulation is not satisfactory and need to be created multiple times
+•  Current formulations are being recorded in written forms on notebooks which makes it difficult to search for existing formula​​​​​​​
+Main Goals
+•  Speed up data collection and processing
+•  Search for that potential formulations that was recorded in the past
+•  Generate satisfactory samples
+The Early Concept
+Using the insights I gathered from the research, I began creating user flows.
+I started creating the Low-fidelity Mockup for both target users using Basalmiq. 
+Mobile Application with the ability for Offline Data Collection to support Sale Representative on collecting customer requirements effectively.
+  
+
+Virtual Assistant (Tablet based application) that aims to liminate time- and cost-consuming trial and error work by suggesting the most suitable formulations.
+  
+
+User testing
+After having a go-ahead from the Stakeholders on the mockups, with two clear design in mind, we conducted remote user testing with a range of utility internal users.
+.Once we had confidence in the design, we began to work on the MVP deliverables.
+
+
+The MVP
+After 3 full days of remote user testing, we debriefed on our findings, whiteboarded what is working in order to narrow down on what we need to iterate on next before finalizing the designs.
+The deliverable was Mid-Fidelity Prototype with more detail information and enhanced interaction based on the feedbacks we received. I used Sketch to work on the Mid-Fidelity Design then upload to Marvelapp to complete the Interactive Prototype. 
+Further steps were being on hold due to BU Investment Prioritization Pipeline. 
+Due to the non-disclosure agreement, only the design for the mobile application could be published, the information in the design was modified to maintain the security of customer information.
+  
+
+  
+
+ Customer Gerneral Information 
+
+Customer Gerneral Information
+ Business &amp; Technical Specification Input 
+
+Business & Technical Specification Input
+ Suggested Formulation based on Customer needs 
+
+Suggested Formulation based on Customer needs
+Personal Reflection
+As I was totally new to the Oil Mining Industry, it was not easy at the beginning to picture the dynamic interrelation between different stakeholders and how their process affect each others. This was a fantastic project that showed me once again the importance of research in order to be empathy with user and their problems as well as expectations. It is important to connect all the dots for the user to help them achieve the bigger goals. I am glad that all of the decisions were user-based. I was always testing my assumptions and kept in mind business restrictions at every step of the way. 
+If I had to do it again, I would love to facilitate a card sorting activity to better categorize features and generate a deeper insight into the Formulation Generating Process. Additionally, I would like to expand the prototype more to test additional edge-cases. This would allow me to prioritize the information better.
+Overall, it was a great project with a big learning curve about the Oil Mining industry and the differences in working culture between Europe, Asia and the US.
